@@ -1,0 +1,353 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: white;
+}
+
+li {
+    list-style: none;
+}
+
+.content {
+    margin: 0 auto;
+    width: 1166px;
+}
+
+.title {
+    h4 {
+        font-size: 15px;
+        font-weight: 500;
+        color: #FF7527;
+    }
+    h3 {
+        font-size: 36px;
+        font-weight: 600;
+        line-height: 150%;
+        color: #203239;
+        margin-bottom: 64px;
+    }
+}
+
+header {
+    background-color: #EEEDDE;
+    padding-top: 50px;
+    nav {
+        .content_rapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        ul {
+            display: flex;
+            color: #203239;
+            gap: 100px;
+            li {
+                font-size: 16px;
+                font-weight: 300;
+                color: #203239;
+                position: relative;
+                transition: .4s;
+            }
+        }
+    }
+}
+
+li:hover {
+    color: red;
+    font-weight: 600;
+}
+
+li:after {
+    content: "";
+    width: 0px;
+    height: 2px;
+    background-color: #F6762E;
+    position: absolute;
+    bottom: -4px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 20px;
+}
+
+li:hover::after {
+    width: 20px;
+}
+
+#banner {
+    padding-top: 96px;
+    padding-bottom: 120px;
+    .banner_rapper {
+        justify-content: space-between;
+        display: flex;
+        padding-left: 100px;
+        padding-right: 100px;
+        .left {
+            h1 {
+                font-size: 56px;
+                font-weight: 600;
+                color: #203239;
+                width: 777px;
+                height: 168px;
+                margin-top: 69px;
+            }
+            p {
+                font-size: 16px;
+                font-weight: 300;
+                color: rgb(32, 50, 57, 55%);
+                width: 544px;
+                height: 60px;
+                line-height: 30px;
+                margin-top: 24px;
+            }
+            .input_rapper {
+                position: relative;
+                input {
+                    width: 508px;
+                    height: 70px;
+                    border-radius: 15px;
+                    border: none;
+                    padding-left: 56px;
+                    margin-top: 55px;
+                }
+                .location_icon {
+                    position: absolute;
+                    left: 29px;
+                    padding-top: 51px;
+                    top: 50%;
+                    transform: translateY(-50%);
+                }
+                button {
+                    border-radius: 16px;
+                    color: rgb(0, 0, 0, 50%);
+                    padding: 25px 23px;
+                    border: none;
+                    background-color: #FFFFFF;
+                    margin-left: 15px;
+                }
+                button:hover {
+                    background-color: bisque;
+                }
+            }
+        }
+    }
+    .right {
+        padding-right: 100px;
+    }
+}
+
+
+/* -------------main part start----------------- */
+
+main {
+    #Properti {
+        margin-bottom: 100px;
+        margin-left: 100px;
+        h2 {
+            font-size: 36px;
+            font-weight: 600;
+            line-height: 150%;
+            color: #203239;
+            width: 533px;
+            height: 108px;
+            margin-top: 100px;
+        }
+        .properti_rapper {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 64px;
+            /* margin-bottom: 100px; */
+            .item {
+                /* border: 1px solid rgb(128, 128, 128, 50%); */
+                font-size: 16px;
+                width: 300px;
+                height: 300px;
+                padding: 20px 32px;
+                position: relative;
+                border-radius: 10px;
+                h3 {
+                    font-size: 16px;
+                    font-weight: 500;
+                    color: #203239;
+                    width: 100px;
+                    height: 24px;
+                }
+                h3:after {
+                    content: "01";
+                    color: #F6762E;
+                    position: absolute;
+                    right: 19px;
+                }
+                p {
+                    font-size: 16px;
+                    font-weight: 300;
+                    line-height: 30px;
+                    width: 235px;
+                    margin-top: 8px;
+                }
+                button {
+                    background: transparent;
+                    border: none;
+                    margin-top: 48px;
+                }
+                button:hover {
+                    background-color: beige;
+                    border-radius: 6px;
+                }
+            }
+            .item::after {
+                content: "";
+                width: 8px;
+                height: 30px;
+                background-color: #FF7527;
+                position: absolute;
+                top: 17px;
+                left: 0;
+                border-radius: 6px;
+            }
+            .item:hover {
+                box-shadow: 4px 4px 4px 0px rgba(0, 0, 0, 0.75);
+                -webkit-box-shadow: 4px 4px 4px 0px rgba(0, 0, 0, 0.75);
+                -moz-box-shadow: 4px 4px 4px 0px rgba(0, 0, 0, 0.75);
+            }
+        }
+    }
+}
+
+
+/* -------------main part end  ----------------- */
+
+#Favorit {
+    background-color: #EEEDDE;
+    padding-bottom: 163px;
+    padding-top: 68px;
+    .Favorit_rapper {
+        display: flex;
+        justify-content: space-between;
+        .left {
+            width: 50%;
+            position: relative;
+            .Faborit___imge {
+                position: absolute;
+                top: 60px;
+                left: 167px;
+            }
+        }
+        .right {
+            width: 50%;
+            h2 {
+                font-size: 36px;
+                font-weight: 600;
+                line-height: 150%;
+                color: #203239;
+            }
+            p {
+                font-size: 16px;
+                font-weight: 600;
+                line-height: 30px;
+                color: #203239;
+                margin-top: 24px;
+            }
+            button {
+                font-size: 16px;
+                font-weight: 600;
+                padding: 13px 41px;
+                color: #203239;
+                margin-top: 41px;
+                border-radius: 10px;
+                border: transparent;
+                border: 1px solid #203239;
+                .phone_icon {
+                    margin-left: 20px;
+                }
+            }
+            button:hover {
+                color: #FFFFFF;
+                background-color: #203239;
+            }
+        }
+    }
+}
+
+#kota {
+    .kota_rapper {
+        display: flex;
+        justify-content: space-between;
+    }
+    .item {
+        h3 {
+            font-size: 24px;
+            font-weight: 500;
+            line-height: 150%;
+            color: #203239;
+            margin-top: 16px;
+        }
+        p {
+            font-size: 14px;
+            font-weight: 300;
+            color: #393020;
+            line-height: 30px;
+            max-width: 356px;
+            margin-top: 8px;
+        }
+    }
+}
+
+.kota_rapper {
+    display: flex;
+    justify-content: space-between;
+}
+
+#kami {
+    padding: 48px;
+    background-color: #EEEDDE;
+    .kami_rapper {
+        display: flex;
+        justify-content: space-between;
+        .left {
+            .call_rapper {
+                display: flex;
+                justify-content: space-between;
+                margin-top: 74px;
+                border-radius: 10px;
+                background-color: #ffffff;
+                gap: 24px;
+                .call_rapper_1 {
+                    p {
+                        font-size: 16px;
+                        font-weight: 500;
+                        color: rgb(9, 8, 8);
+                        background-color: #FFFFFF;
+                        span {
+                            color: red;
+                        }
+                    }
+                }
+            }
+            .call_rapper_2 {
+                p {
+                    font-size: 16px;
+                    font-weight: 500;
+                    color: orange;
+                }
+            }
+        }
+    }
+}
+
+.button {
+    width: 108px;
+}
+
+.call_rapper {
+    display: flex;
+}
+
+.logo {
+    padding-top: 48px;
+}
